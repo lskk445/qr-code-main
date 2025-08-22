@@ -1,0 +1,45 @@
+* {
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #D5E1EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:15px;
+    width: 100dvw;
+    height: 100dvh;
+    font-family: 'Outfit';
+}
+
+h2 {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+main {
+    width: 320px;
+    height: 499px;
+    text-align: center;
+    background-color: #fff;
+    padding:16px;
+    border-radius: 20px;
+}
+
+main img {
+    width: 288px;
+    height: 288px;
+    border-radius: 20px;
+    
+}
+
+.main-div-content {
+    margin-top:24px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    padding:0 16px;
+}
